@@ -12,5 +12,7 @@ router.delete("/:id/like", authMiddleware, TweetController.unlikeTweet);
 
 router.post("/:id/retweet", authMiddleware, TweetController.retweet);
 router.delete("/:id/retweet", authMiddleware, TweetController.unretweet);
+router.get("/timeline", authMiddleware, TweetController.getHomeTimeline);
+
 
 export default router;
